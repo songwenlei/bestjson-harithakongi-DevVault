@@ -8,3 +8,4 @@ Tools that help developers write, manage, debug and ship software.
 | GitHub | Yes | Git hosting and collaboration | [Visit](https://github.com/) |
 | GitHub Desktop | Yes | Git workflows with a desktop interface | [Visit](https://desktop.github.com/) |
 | Postman | Yes | API development and testing | [Visit](https://www.postman.com/) |
+| BestJSON | Yes | Format, validate and inspect JSON locally in the browser | [Visit](https://bestjson.com/) |
